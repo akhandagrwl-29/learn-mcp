@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mcp-learn-remote": {
+      "type": "streamableHttp",
+      "url": "http://YOUR_SERVER_HOST:8080"
+    }
+  }
+}

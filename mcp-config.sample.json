@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mcp-learn": {
+      "command": "go",
+      "args": ["run", "."],
+      "cwd": "/Users/akhandagarwal/go/src/github.com/Allen-Career-Institute/mcp-learn"
+    }
+  }
+}
